@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I am Joydeep Burman , a working professional interested in software and data science in the life sciendes👋
 
 <!--
 **JoydeepBurman/JoydeepBurman** repository - its README.md (this file) appears on my GitHub profile.
